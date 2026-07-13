@@ -4,17 +4,17 @@ const { Pool } = require('pg');
 const app = express();
 const port = 3000;
 
+// Konfigurasi koneksi PostgreSQL
 const pool = new Pool({
     user: 'postgres',
     host: 'localhost',
     database: 'mahasiswa',
-    password: 'F1R4_RiF4', 
-    port: 5432,
+    password: 'F1R4_RiF4',
 });
 
 app.use(express.json());
 
-// Endpoint GET untuk mengambil data dari PostgreSQL
+// Endpoint GET /api/biodata yang tadi tidak ditemukan
 app.get('/api/biodata', async (req, res) => {
     try {
         const result = await pool.query('SELECT id, nama, nim, kelas FROM biodata');

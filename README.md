@@ -36,4 +36,5 @@ Buka Postman atau Browser, lalu akses endpoint berikut:
 
 ---
 ### Screenshot Hasil GET Data (Browser/Postman)
-*(Silakan edit file ini dan tambahkan screenshot / gambar hasil dari Postman atau browser di sini setelah kode berhasil dijalankan)*
+![Postman](image.png)
+![Browser](image-1.png)
